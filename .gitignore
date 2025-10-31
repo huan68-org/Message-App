@@ -1,0 +1,47 @@
+# -----------------------------------
+# 1. DEPENDENCIES & BUILD ARTIFACTS
+# -----------------------------------
+# Thư mục chứa các gói thư viện
+node_modules
+# Thư mục build của Vite/React (sản phẩm cuối cùng)
+/dist
+/build
+/dist-ssr
+/coverage
+
+# -----------------------------------
+# 2. CONFIG & ENVIRONMENT
+# -----------------------------------
+# File chứa các biến môi trường nhạy cảm
+.env
+# Loại trừ tất cả các file .local (ví dụ: .env.local, config.local)
+*.local
+# Cấm theo dõi file logs của NPM/YARN
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# -----------------------------------
+# 3. EDITOR & IDE (Môi trường phát triển)
+# -----------------------------------
+# Thư mục cấu hình của VS Code
+.vscode/
+# Loại trừ tất cả trừ tệp extensions.json (file chia sẻ extension khuyến nghị)
+!.vscode/extensions.json
+# Thư mục cấu hình của các IDE khác
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# -----------------------------------
+# 4. OS & THUMBS
+# -----------------------------------
+# File của macOS
+.DS_Store
+# File của Windows
+Thumbs.db
